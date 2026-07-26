@@ -1,0 +1,29 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Apprendre Flutter",
+      "description": "Comprendre BLoC et Dio",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "title": "Créer une Todo App",
+      "description": "Tester json-server",
+      "completed": false
+    },
+    {
+      "id": "yzgdQ2JFftI",
+      "title": "java",
+      "description": "cours java",
+      "completed": false
+    },
+    {
+      "id": "pBkHs3avmLI",
+      "title": "C",
+      "description": "cours C",
+      "completed": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
